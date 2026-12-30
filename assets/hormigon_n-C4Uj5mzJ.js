@@ -1,0 +1,1 @@
+var e=new URL(`hormigon_n-BK5jNCRN.webp`,import.meta.url).href;export{e as default};

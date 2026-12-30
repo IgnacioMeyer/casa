@@ -1,0 +1,1 @@
+var e=new URL(`cemento_c-BjNfalfr.webp`,import.meta.url).href;export{e as default};

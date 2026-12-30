@@ -1,0 +1,1 @@
+var e=new URL(`revoque_r-C2yND9dw.webp`,import.meta.url).href;export{e as default};

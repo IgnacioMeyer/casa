@@ -1,0 +1,1 @@
+var e=new URL(`parquet_c-ywULprAZ.webp`,import.meta.url).href;export{e as default};

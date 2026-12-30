@@ -1,0 +1,1 @@
+var e=new URL(`alfombra_n-B1embYRT.webp`,import.meta.url).href;export{e as default};

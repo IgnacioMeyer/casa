@@ -1,0 +1,1 @@
+var e=new URL(`tela_n-C0fQFL15.webp`,import.meta.url).href;export{e as default};

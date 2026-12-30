@@ -1,0 +1,1 @@
+var e=new URL(`ladrillo_c-D3nCEBA4.webp`,import.meta.url).href;export{e as default};

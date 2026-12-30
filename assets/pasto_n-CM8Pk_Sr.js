@@ -1,0 +1,1 @@
+var e=new URL(`pasto_n-CK-FacN5.webp`,import.meta.url).href;export{e as default};

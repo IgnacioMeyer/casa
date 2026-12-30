@@ -1,0 +1,1 @@
+var e=new URL(`nogal_r-CnBX0b7m.webp`,import.meta.url).href;export{e as default};
